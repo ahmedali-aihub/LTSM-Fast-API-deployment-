@@ -1,0 +1,7 @@
+fastapi 
+uvicorn # used to run Fast API server 
+numpy 
+joblib 
+scikit-learn
+tensorflow
+pydantic  # used for validating incomming data 
