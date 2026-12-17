@@ -1,8 +1,10 @@
+# import necessary libraries
 import joblib 
 import numpy as np 
 from tensorflow.keras.models import load_model
 from pydantic import BaseModel
 from fastapi import FastAPI,HTTPException
+import pandas as pd
 
 # load the model and scaler 
 scaler = joblib.load('LSTM_scaler.pkl')
